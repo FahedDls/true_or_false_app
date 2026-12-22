@@ -30,8 +30,8 @@ The images below are example question assets, not screenshots of the running app
 Install Flutter with a Dart SDK compatible with the project's `^3.10.0` requirement.
 
 ```bash
-git clone https://github.com/FahedDls/ture_or_false_app.git
-cd ture_or_false_app
+git clone https://github.com/FahedDls/true_or_false_app.git
+cd true_or_false_app
 flutter pub get
 flutter run
 ```
